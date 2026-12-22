@@ -1,0 +1,107 @@
+# BUSINESS REQUIREMENTS DOCUMENT (BRD)
+
+## Project Title
+Zomato Food Delivery Analytics Dashboard
+
+## 1. Project Overview
+The objective of this project is to analyse Zomato food delivery data and develop an interactive Power BI dashboard to monitor business performance, revenue generation, customer satisfaction, order trends, and delivery operations.
+
+The dashboard provides meaningful insights to support data-driven business decisions.
+
+## 2. Business Problem
+Food delivery businesses handle a large volume of orders across multiple cities and payment methods.
+
+Without proper analysis, it becomes difficult to:
+- Monitor revenue and order performance.
+- Identify high-performing cities.
+- Understand customer payment preferences.
+- Track cancelled and delivered orders.
+- Monitor customer ratings and delivery time.
+
+The business requires a centralized dashboard to analyse these performance indicators.
+
+## 3. Project Objectives
+- Analyse overall order volume and revenue.
+- Identify monthly revenue trends.
+- Compare revenue performance across cities.
+- Understand payment method distribution.
+- Monitor order delivery and cancellation status.
+- Evaluate customer ratings.
+- Track average delivery time.
+
+## 4. Stakeholders
+- Business Managers
+- Operations Managers
+- Sales and Marketing Teams
+- Data Analysts
+- Business Decision Makers
+
+## 5. Scope of the Project
+
+### In Scope
+- Data analysis and visualization using Power BI.
+- KPI development.
+- Revenue trend analysis.
+- City-wise revenue analysis.
+- Payment method analysis.
+- Order status analysis.
+- Interactive dashboard filters.
+
+### Out of Scope
+- Live order tracking.
+- Customer-facing mobile application.
+- Real-time payment processing.
+- Predictive machine learning models.
+
+## 6. Functional Requirements
+
+| ID | Requirement |
+|---|---|
+| FR01 | Display total orders |
+| FR02 | Display total revenue |
+| FR03 | Calculate average order value |
+| FR04 | Display average customer rating |
+| FR05 | Calculate average delivery time |
+| FR06 | Calculate cancellation rate |
+| FR07 | Show monthly revenue trends |
+| FR08 | Compare revenue by city |
+| FR09 | Analyse orders by payment method |
+| FR10 | Show orders by delivery status |
+| FR11 | Provide interactive city, payment and year filters |
+
+## 7. Key Performance Indicators (KPIs)
+
+| KPI | Dashboard Value |
+|---|---:|
+| Total Orders | 9,000 |
+| Total Revenue | 4.56M |
+| Average Order Value | 506.36 |
+| Average Customer Rating | 3.93 |
+| Average Delivery Time | 36.78 |
+| Cancellation Rate | 10.16% |
+
+## 8. Non-Functional Requirements
+- Dashboard should be user-friendly.
+- Visuals should be easy to understand.
+- Filters should interact with relevant charts.
+- Data should be presented accurately.
+- Dashboard should provide a clear overview of business performance.
+
+## 9. Expected Business Outcomes
+- Better understanding of revenue performance.
+- Identification of top-performing cities.
+- Improved monitoring of cancelled orders.
+- Better understanding of customer preferences.
+- Support for operational and business decisions.
+
+## 10. Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+
+## 11. Project Deliverable
+An interactive Power BI dashboard containing business KPIs, revenue analysis, city-wise performance, payment analysis, order status analysis, and interactive filters.
+
+## 12. Conclusion
+The Zomato Food Delivery Analytics Dashboard provides a centralized view of business performance and helps stakeholders understand important business metrics through interactive data visualization.
